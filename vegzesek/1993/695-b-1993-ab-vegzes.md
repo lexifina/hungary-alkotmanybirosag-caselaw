@@ -1,0 +1,94 @@
+---
+hatarozatszam: "695/B/1993. AB végzés"
+ugyszam: "695/B/1993"
+meghozatal: "1993-12-14"
+eloado_alkotmanybiro: "Schmidt Péter Dr."
+forras: "https://api.alkotmanybirosag.hu/TalalatById?id=810CC29FE7C1EE1DC1257ADA00528A7D"
+forras_neve: "Alkotmánybíróság, alkotmanybirosag.hu"
+---
+
+# Alkotmánybíróság 695/B/1993. AB végzés
+
+Az Alkotmánybíróság kormányhatározat
+
+alkotmányellenességének utólagos megállapítása iránt
+benyújtott indítvány alapján meghozta a következő
+
+végzést :
+
+Az Alkotmánybíróság a 3654/1992. (XI. 26.) Kormányhatározat
+alkotmányellenességének megállapítására és megsemmisítésére
+irányuló indítványt visszautasítja. Indokolás
+
+I.
+
+Indítványozó azzal a kérelemmel fordult az
+
+Alkotmánybírósághoz, hogy állapítsa meg a 3654/1992. (XI.
+
+26.) Korm. hat. alkotmányellenességét, mivel az ellentétes a
+társadalmi szervezetek kezelői jogának megszüntetéséről
+szóló 1990. évi LXX. törvény 2. §-ával, valamint sérti az
+Országgyűlés 24/1993. (IV. 9.) Ogy. határozatának 5. a )
+
+pontjában foglaltakat.
+
+II.
+
+Az Alkotmánybíróságról szóló 1989. évi XXXII. törvény ( a
+továbbiakban : ABtv. ) 1. § b ) pontja alapján az
+Alkotmánybíróság hatásköre jogszabály, valamint az állami
+irányítás egyéb jogi eszköze alkotmányellenességének
+utólagos vizsgálatára terjed ki.
+
+Az állam szerveinek jogalkotó hatáskörét az Alkotmány és a
+jogalkotásról szóló 1989. évi XI. törvény ( a továbbiakban :
+
+Jat. ) szabályozza. A Jat. határozza meg azt is, hogy az
+állami szervek aktusai közül melyek minősülnek
+jogszabálynak, és melyek azok, amelyek az állami irányítás
+egyéb jogi eszközei közé tartoznak.
+
+Az Alkotmány és a Jat. rendelkezései alapján a Kormány
+határozata nem tekinthető jogszabálynak. A Jat. 46. § (1)
+
+bekezdése értelmében a Kormány határozatban szabályozza az
+általa irányított szervek feladatait, a saját működését és
+állapítja meg a feladatkörébe tartozó terveket. A 46. § (2)
+
+bekezdés szerint e rendelkezés nem érinti a Kormány egyedi
+határozat meghozatalára vonatkozó jogát.
+
+E törvényi szabályoknak megfelelően tehát nem minden
+kormányhatározat tartozik az állami irányítás egyéb jogi
+eszközei közé. Az állami irányítás egyéb jogi eszközének
+csak azok tekinthetők, amelyek a 46. § (1) bekezdésében
+foglalt tartalommal bírnak. A 46. § (2) bekezdés
+kifejezetten kizárja az állami irányítás egyéb jogi eszközei
+köréből az egyedi kormányhatározatokat.
+
+Az Alkotmánybíróságnak hatásköre vizsgálata során abban a
+kérdésben kellett állást foglalnia, hogy az indítványozó
+által támadott 3654/1992. (XI. 26.) számú Kormányhatározat
+minősíthető-e a Jat. 46. § (1) bekezdése alapján az állami
+irányítás egyéb jogi eszközei körébe tartozó normatív
+határozatnak.
+
+A vizsgált határozatban a Kormány meghatározott
+ingatlanoknak meghatározott szerv számára történő átadásáról
+döntött. Ez az aktus normatív tartalommal nem bír, a Kormány
+konkrét döntését foglalja magába.
+
+Mindezek alapján az Alkotmánybíróság megállapította, hogy a
+kifogásolt kormányhatározat alkotmányellenességének
+vizsgálatára nincs hatásköre. Ezért az indítványt - érdemi
+vizsgálat nélkül - visszautasította. Dr. Schmidt Péter
+előadó alkotmánybíró
+
+Dr. Vörös Imre
+
+alkotmánybíró
+
+Dr. Zlinszky János
+
+alkotmánybíró
