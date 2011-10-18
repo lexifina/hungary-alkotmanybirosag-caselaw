@@ -1,0 +1,126 @@
+---
+hatarozatszam: "73/2011. (X. 19.) AB határozat"
+ugyszam: "503/H/2011"
+meghozatal: "2011-10-18"
+eloado_alkotmanybiro: "Bragyova András Dr."
+forras: "https://api.alkotmanybirosag.hu/TalalatById?id=4D5D394C97BAFA34C1257ADA00527CE7"
+forras_neve: "Alkotmánybíróság, alkotmanybirosag.hu"
+---
+
+# Alkotmánybíróság 73/2011. (X. 19.) AB határozat
+
+Az Alkotmánybíróság az Országos Választási Bizottság által
+országos népszavazás kezdeményezésére irányuló aláírásgyűjtő
+ív mintapéldánya és az azon szereplő kérdés hitelesítése
+tárgyában hozott határozat ellen benyújtott kifogás alapján
+meghozta a következő
+
+határozatot:
+
+Az Alkotmánybíróság az Országos Választási Bizottság 25/2011.
+
+(III. 9.) OVB határozatát helybenhagyja.
+
+Az Alkotmánybíróság ezt a határozatát a Magyar Közlönyben
+közzéteszi.
+
+Indokolás
+
+1. Magánszemélyek 2011. február 8-án országos népszavazási
+kezdeményezés tárgyában aláírásgyűjtő ív mintapéldányát
+nyújtották be az Országos Választási Bizottsághoz (a
+továbbiakban: OVB) az országos népszavazásról és népi
+kezdeményezésről szóló 1998. évi III. törvény (a továbbiakban:
+
+Nsztv.) 2. §-a szerinti hitelesítés céljából.
+
+Az aláírásgyűjtő íven a következő kérdés szerepelt: „Egyetért-
+e Ön azzal, hogy az Országgyűlés jogszabályi úton avatkozzon
+be a deviza alapú hitelek szerződéseibe és változtassa meg
+azokat úgy, hogy a forint árfolyamának ingadozása miatti
+adósságállomány és törlesztőrészlet változások 50%-a a hitelt
+nyújtó bankokat terhelje vagy illesse meg?”
+
+Az OVB a 25/2011. (III. 9.) OVB határozatával (a továbbiakban:
+
+OVBh.) az országos népszavazási kezdeményezés aláírásgyűjtő
+ívének hitelesítését megtagadta. Határozatát azzal indokolta,
+hogy az abban foglalt kérdés nem felel meg az Nsztv. 13. § (1)
+
+bekezdésében foglalt egyértelműség követelményének, továbbá az
+Alkotmánybíróság 26/2007. (IV. 25.) AB határozatban foglaltak
+alapján a kezdeményező által feltett kérdés nem tekinthető
+egyértelműnek. Megállapította továbbá, hogy a kérdésben
+tartott eredményes népszavazás olyan jogalkotási
+kötelezettséget teremtene, amely kiszámíthatatlan
+következményekkel járna. Így a választópolgár döntése
+meghozatalakor nem lehetne tisztában azzal, hogy a kérdésre
+„igen”-nel vagy „nem”-mel történő szavazás esetén, döntésének
+milyen pénzügyi vagy egyéb következményei lennének.
+
+A 25/2011. (III. 9.) OVB határozat a Magyar Közlöny 2011. évi
+24. számában, 2011. március 9-én jelent meg. A választási
+eljárásról szóló 1997. évi C. törvény (a továbbiakban: Ve.)
+
+130. § (1) bekezdése szerint az OVB-nek az aláírásgyűjtő ív,
+illetőleg a konkrét kérdés hitelesítésével kapcsolatos döntése
+elleni kifogást a határozat közzétételét követő tizenöt napon
+belül lehet benyújtani. A határozat ellen 2011. március 24-én
+15 óra 20 perckor — határidőben — érkezett a népszavazás
+kezdeményezőitől kifogás. A kifogást tevők szerint az általuk
+feltett kérdés megfelel az Nsztv. egyértelműségi
+követelményének.
+
+2. Az Alkotmánybíróság hatáskörét a jelen ügyben az
+Alkotmánybíróságról szóló 1989. évi XXXII. törvény 1. § h)
+
+pontja alapján a Ve. 130. §-a határozza meg. Az
+Alkotmánybíróság eljárása ebben a hatáskörben jogorvoslati
+természetű. Ennek során az Alkotmánybíróság — alkotmányos
+jogállásával és rendeltetésével összhangban — a beérkezett
+kifogás keretei között azt vizsgálja, hogy az aláírásgyűjtő ív
+és a népszavazásra szánt kérdés megfelel-e a jogszabályi
+feltételeknek, és hogy az OVB az aláírásgyűjtő ív hitelesítési
+eljárásában az Alkotmánynak és az irányadó törvényeknek
+megfelelően járt-e el [63/2002. (XII. 3.) AB határozat, ABH
+2002, 342.]. Eljárása során az Alkotmánybíróság e feladatát
+alkotmányos jogállásával és rendeltetésével összhangban látja
+el [25/1999. (VII. 7.) AB határozat, ABH 1999, 251, 256.].
+
+Az OVB határozatával egyetértve az Alkotmánybíróság a kifogást
+nem találta megalapozottnak, és az OVBh.-t indokai alapján
+helybenhagyta.
+
+Az Alkotmánybíróság a határozat közzétételét az OVB
+határozatnak a Magyar Közlönyben való megjelenésére
+tekintettel rendelte el. Dr. Paczolay Péter
+
+az Alkotmánybíróság elnöke
+
+Dr. Balogh Elemér Dr. Balsai istván
+
+alkotmánybíró alkotmánybíró
+
+Dr. Bihari Mihály Dr. Bragyova András
+
+alkotmánybíró előadó alkotmánybíró
+
+Dr. Dienes-Oehm Egon Dr. Holló András
+
+alkotmánybíró alkotmánybíró
+
+Dr. Kiss László Dr. Kovács Péter
+
+alkotmánybíró alkotmánybíró
+
+Dr. Lenkovics Barnabás Dr. Lévay Miklós
+
+alkotmánybíró alkotmánybíró
+
+Dr. Pokol Béla Dr. Stumpf István
+
+alkotmánybíró alkotmánybíró
+
+Dr. Szalay Péter Dr. Szívós Mária
+
+alkotmánybíró alkotmánybíró
